@@ -85,7 +85,7 @@ export default function ValentinesProposal() {
         {step === 0 && (
           <motion.h2
             key="step-0"
-            className={`text-4xl font-semibold mb-4 ${playfairDisplay.className}`}
+            className={`text-4xl font-semibold mb-4 text-white text-center ${playfairDisplay.className}`}
             transition={{ duration: 1 }}
             initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
@@ -97,7 +97,7 @@ export default function ValentinesProposal() {
         {step === 1 && (
           <motion.h2
             key="step-1"
-            className={`text-4xl font-semibold mb-4 ${playfairDisplay.className}`}
+            className={`text-4xl font-semibold mb-4 text-white text-center ${playfairDisplay.className}`}
             transition={{ duration: 3 }}
             initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
